@@ -2,7 +2,7 @@
 
 
 services:
-  db_alter_auth:
+  testsund_db_alter_auth:
     image: postgres:alpine
     restart: always
     healthcheck:
