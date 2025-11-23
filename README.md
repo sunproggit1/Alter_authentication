@@ -1,1 +1,3 @@
-# Alter_authentication
+# Alter Authentication
+
+Основная документация находится в [`readme.md`](./readme.md). Здесь оставлена краткая ссылка для удобства.
